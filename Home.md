@@ -24,9 +24,9 @@
 
 📁 Важные ссылки
 
-- 🔗 Репозиторий на GitHub: [[https://github.com/Vildan2912/MusicWebSite]]
-- 🔗 Трекер задач: [[https://github.com/Vildan2912/MusicWebSite/issues]]
-- 🔗 Wiki: [[https://github.com/Vildan2912/MusicWebSite/wiki]]
+- 🔗 Репозиторий на GitHub: https://github.com/Vildan2912/MusicWebSite
+- 🔗 Трекер задач: https://github.com/Vildan2912/MusicWebSite/issues
+- 🔗 Wiki: https://github.com/Vildan2912/MusicWebSite/wiki
 
 *Последнее обновление Wiki: 08.04.2025*
 ```
