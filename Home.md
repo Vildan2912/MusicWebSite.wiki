@@ -21,7 +21,7 @@
 | Роль               | Имя     | Зона ответственности                        | GitHub Ник  |
 | Backend Developer  | Егор    | API, БД, авторизация, стриминг              | @Yikeikey   |
 | Frontend Developer | Вильдан | Верстка, JS-логика, плеер, кабинеты         | @Vildan2912 |
-| Project Manager    | Вильдан | Документация, Wiki, Issues, контроль сроков | @Yikeikey   |
+| Project Manager    | Вильдан | Документация, Wiki, Issues, контроль сроков | @Vildan2912 |
 
 📁 Важные ссылки
 
@@ -29,5 +29,5 @@
 - 🔗 Трекер задач: https://github.com/Vildan2912/MusicWebSite/issues
 - 🔗 Wiki: https://github.com/Vildan2912/MusicWebSite/wiki
 
-*Последнее обновление Wiki: 08.04.2025*
+*Последнее обновление Wiki: 14.04.2025*
 ```
